@@ -1,0 +1,6609 @@
+{
+  "corpus_size": 20,
+  "modes": [
+    "bullet",
+    "caveman",
+    "dense",
+    "engineer",
+    "headline",
+    "schema",
+    "spartan",
+    "telegraph",
+    "tweet",
+    "zen"
+  ],
+  "aggregates": {
+    "spartan": {
+      "n": 20,
+      "char_reduction_mean": 0.6032,
+      "char_reduction_stdev": 0.0591,
+      "word_reduction_mean": 0.6365,
+      "word_reduction_stdev": 0.0633,
+      "token_reduction_mean": 0.6187,
+      "token_reduction_stdev": 0.0593,
+      "mean_reduction": 0.6195,
+      "mean_reduction_min": 0.5161,
+      "mean_reduction_max": 0.73,
+      "preservation_pass_rate": 0.55
+    },
+    "caveman": {
+      "n": 20,
+      "char_reduction_mean": 0.7392,
+      "char_reduction_stdev": 0.0452,
+      "word_reduction_mean": 0.7638,
+      "word_reduction_stdev": 0.0483,
+      "token_reduction_mean": 0.7507,
+      "token_reduction_stdev": 0.0448,
+      "mean_reduction": 0.7512,
+      "mean_reduction_min": 0.658,
+      "mean_reduction_max": 0.8509,
+      "preservation_pass_rate": 0.5
+    },
+    "telegraph": {
+      "n": 20,
+      "char_reduction_mean": 0.702,
+      "char_reduction_stdev": 0.0582,
+      "word_reduction_mean": 0.7365,
+      "word_reduction_stdev": 0.054,
+      "token_reduction_mean": 0.7182,
+      "token_reduction_stdev": 0.0552,
+      "mean_reduction": 0.7189,
+      "mean_reduction_min": 0.6239,
+      "mean_reduction_max": 0.8367,
+      "preservation_pass_rate": 0.45
+    },
+    "tweet": {
+      "n": 20,
+      "char_reduction_mean": 0.7217,
+      "char_reduction_stdev": 0.054,
+      "word_reduction_mean": 0.7439,
+      "word_reduction_stdev": 0.0543,
+      "token_reduction_mean": 0.7321,
+      "token_reduction_stdev": 0.0522,
+      "mean_reduction": 0.7326,
+      "mean_reduction_min": 0.6194,
+      "mean_reduction_max": 0.7978,
+      "preservation_pass_rate": 0.45
+    },
+    "headline": {
+      "n": 20,
+      "char_reduction_mean": 0.7103,
+      "char_reduction_stdev": 0.0508,
+      "word_reduction_mean": 0.7486,
+      "word_reduction_stdev": 0.0499,
+      "token_reduction_mean": 0.7282,
+      "token_reduction_stdev": 0.0493,
+      "mean_reduction": 0.729,
+      "mean_reduction_min": 0.6271,
+      "mean_reduction_max": 0.8039,
+      "preservation_pass_rate": 0.45
+    },
+    "bullet": {
+      "n": 20,
+      "char_reduction_mean": 0.5742,
+      "char_reduction_stdev": 0.0488,
+      "word_reduction_mean": 0.5972,
+      "word_reduction_stdev": 0.0489,
+      "token_reduction_mean": 0.5849,
+      "token_reduction_stdev": 0.0466,
+      "mean_reduction": 0.5855,
+      "mean_reduction_min": 0.4848,
+      "mean_reduction_max": 0.6805,
+      "preservation_pass_rate": 0.5
+    },
+    "schema": {
+      "n": 20,
+      "char_reduction_mean": 0.6567,
+      "char_reduction_stdev": 0.0604,
+      "word_reduction_mean": 0.7139,
+      "word_reduction_stdev": 0.0649,
+      "token_reduction_mean": 0.6833,
+      "token_reduction_stdev": 0.0609,
+      "mean_reduction": 0.6846,
+      "mean_reduction_min": 0.5461,
+      "mean_reduction_max": 0.7844,
+      "preservation_pass_rate": 0.25
+    },
+    "zen": {
+      "n": 20,
+      "char_reduction_mean": 0.7709,
+      "char_reduction_stdev": 0.0463,
+      "word_reduction_mean": 0.7792,
+      "word_reduction_stdev": 0.0447,
+      "token_reduction_mean": 0.7749,
+      "token_reduction_stdev": 0.0441,
+      "mean_reduction": 0.775,
+      "mean_reduction_min": 0.6934,
+      "mean_reduction_max": 0.872,
+      "preservation_pass_rate": 0.3
+    },
+    "engineer": {
+      "n": 20,
+      "char_reduction_mean": 0.751,
+      "char_reduction_stdev": 0.0668,
+      "word_reduction_mean": 0.7632,
+      "word_reduction_stdev": 0.0668,
+      "token_reduction_mean": 0.7567,
+      "token_reduction_stdev": 0.0663,
+      "mean_reduction": 0.757,
+      "mean_reduction_min": 0.5823,
+      "mean_reduction_max": 0.889,
+      "preservation_pass_rate": 0.45
+    },
+    "dense": {
+      "n": 20,
+      "char_reduction_mean": 0.7414,
+      "char_reduction_stdev": 0.0499,
+      "word_reduction_mean": 0.7885,
+      "word_reduction_stdev": 0.0453,
+      "token_reduction_mean": 0.7635,
+      "token_reduction_stdev": 0.0463,
+      "mean_reduction": 0.7645,
+      "mean_reduction_min": 0.6502,
+      "mean_reduction_max": 0.853,
+      "preservation_pass_rate": 0.45
+    }
+  },
+  "per_prompt": [
+    {
+      "id": "cr-01",
+      "category": "code-review",
+      "baseline": {
+        "chars": 662,
+        "words": 112,
+        "token_estimate": 157.42,
+        "char_estimate": 165.5,
+        "word_estimate": 149.33
+      },
+      "modes": {
+        "spartan": {
+          "compressed": {
+            "chars": 254,
+            "words": 42,
+            "token_estimate": 59.75,
+            "char_estimate": 63.5,
+            "word_estimate": 56.0
+          },
+          "char_reduction": 0.6163,
+          "word_reduction": 0.625,
+          "token_reduction": 0.6204,
+          "mean_reduction": 0.6206,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "caveman": {
+          "compressed": {
+            "chars": 176,
+            "words": 31,
+            "token_estimate": 42.67,
+            "char_estimate": 44.0,
+            "word_estimate": 41.33
+          },
+          "char_reduction": 0.7341,
+          "word_reduction": 0.7232,
+          "token_reduction": 0.7289,
+          "mean_reduction": 0.7288,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "telegraph": {
+          "compressed": {
+            "chars": 221,
+            "words": 35,
+            "token_estimate": 50.96,
+            "char_estimate": 55.25,
+            "word_estimate": 46.67
+          },
+          "char_reduction": 0.6662,
+          "word_reduction": 0.6875,
+          "token_reduction": 0.6763,
+          "mean_reduction": 0.6766,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "tweet": {
+          "compressed": {
+            "chars": 238,
+            "words": 41,
+            "token_estimate": 57.08,
+            "char_estimate": 59.5,
+            "word_estimate": 54.67
+          },
+          "char_reduction": 0.6405,
+          "word_reduction": 0.6339,
+          "token_reduction": 0.6374,
+          "mean_reduction": 0.6373,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "headline": {
+          "compressed": {
+            "chars": 257,
+            "words": 40,
+            "token_estimate": 58.79,
+            "char_estimate": 64.25,
+            "word_estimate": 53.33
+          },
+          "char_reduction": 0.6118,
+          "word_reduction": 0.6429,
+          "token_reduction": 0.6265,
+          "mean_reduction": 0.6271,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "bullet": {
+          "compressed": {
+            "chars": 325,
+            "words": 54,
+            "token_estimate": 76.62,
+            "char_estimate": 81.25,
+            "word_estimate": 72.0
+          },
+          "char_reduction": 0.5091,
+          "word_reduction": 0.5179,
+          "token_reduction": 0.5133,
+          "mean_reduction": 0.5134,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "schema": {
+          "compressed": {
+            "chars": 311,
+            "words": 49,
+            "token_estimate": 71.54,
+            "char_estimate": 77.75,
+            "word_estimate": 65.33
+          },
+          "char_reduction": 0.5302,
+          "word_reduction": 0.5625,
+          "token_reduction": 0.5455,
+          "mean_reduction": 0.5461,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "zen": {
+          "compressed": {
+            "chars": 199,
+            "words": 30,
+            "token_estimate": 44.88,
+            "char_estimate": 49.75,
+            "word_estimate": 40.0
+          },
+          "char_reduction": 0.6994,
+          "word_reduction": 0.7321,
+          "token_reduction": 0.7149,
+          "mean_reduction": 0.7155,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "engineer": {
+          "compressed": {
+            "chars": 281,
+            "words": 46,
+            "token_estimate": 65.79,
+            "char_estimate": 70.25,
+            "word_estimate": 61.33
+          },
+          "char_reduction": 0.5755,
+          "word_reduction": 0.5893,
+          "token_reduction": 0.5821,
+          "mean_reduction": 0.5823,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "dense": {
+          "compressed": {
+            "chars": 244,
+            "words": 37,
+            "token_estimate": 55.17,
+            "char_estimate": 61.0,
+            "word_estimate": 49.33
+          },
+          "char_reduction": 0.6314,
+          "word_reduction": 0.6696,
+          "token_reduction": 0.6495,
+          "mean_reduction": 0.6502,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        }
+      }
+    },
+    {
+      "id": "cr-02",
+      "category": "code-review",
+      "baseline": {
+        "chars": 732,
+        "words": 125,
+        "token_estimate": 174.83,
+        "char_estimate": 183.0,
+        "word_estimate": 166.67
+      },
+      "modes": {
+        "spartan": {
+          "compressed": {
+            "chars": 281,
+            "words": 43,
+            "token_estimate": 63.79,
+            "char_estimate": 70.25,
+            "word_estimate": 57.33
+          },
+          "char_reduction": 0.6161,
+          "word_reduction": 0.656,
+          "token_reduction": 0.6351,
+          "mean_reduction": 0.6358,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "caveman": {
+          "compressed": {
+            "chars": 205,
+            "words": 28,
+            "token_estimate": 44.29,
+            "char_estimate": 51.25,
+            "word_estimate": 37.33
+          },
+          "char_reduction": 0.7199,
+          "word_reduction": 0.776,
+          "token_reduction": 0.7467,
+          "mean_reduction": 0.7475,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "telegraph": {
+          "compressed": {
+            "chars": 253,
+            "words": 37,
+            "token_estimate": 56.29,
+            "char_estimate": 63.25,
+            "word_estimate": 49.33
+          },
+          "char_reduction": 0.6544,
+          "word_reduction": 0.704,
+          "token_reduction": 0.678,
+          "mean_reduction": 0.6788,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "tweet": {
+          "compressed": {
+            "chars": 226,
+            "words": 34,
+            "token_estimate": 50.92,
+            "char_estimate": 56.5,
+            "word_estimate": 45.33
+          },
+          "char_reduction": 0.6913,
+          "word_reduction": 0.728,
+          "token_reduction": 0.7087,
+          "mean_reduction": 0.7093,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "headline": {
+          "compressed": {
+            "chars": 247,
+            "words": 35,
+            "token_estimate": 54.21,
+            "char_estimate": 61.75,
+            "word_estimate": 46.67
+          },
+          "char_reduction": 0.6626,
+          "word_reduction": 0.72,
+          "token_reduction": 0.6899,
+          "mean_reduction": 0.6908,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "bullet": {
+          "compressed": {
+            "chars": 361,
+            "words": 55,
+            "token_estimate": 81.79,
+            "char_estimate": 90.25,
+            "word_estimate": 73.33
+          },
+          "char_reduction": 0.5068,
+          "word_reduction": 0.56,
+          "token_reduction": 0.5322,
+          "mean_reduction": 0.533,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "schema": {
+          "compressed": {
+            "chars": 324,
+            "words": 47,
+            "token_estimate": 71.83,
+            "char_estimate": 81.0,
+            "word_estimate": 62.67
+          },
+          "char_reduction": 0.5574,
+          "word_reduction": 0.624,
+          "token_reduction": 0.5891,
+          "mean_reduction": 0.5902,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 0,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "zen": {
+          "compressed": {
+            "chars": 200,
+            "words": 31,
+            "token_estimate": 45.67,
+            "char_estimate": 50.0,
+            "word_estimate": 41.33
+          },
+          "char_reduction": 0.7268,
+          "word_reduction": 0.752,
+          "token_reduction": 0.7388,
+          "mean_reduction": 0.7392,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 0,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "engineer": {
+          "compressed": {
+            "chars": 240,
+            "words": 37,
+            "token_estimate": 54.67,
+            "char_estimate": 60.0,
+            "word_estimate": 49.33
+          },
+          "char_reduction": 0.6721,
+          "word_reduction": 0.704,
+          "token_reduction": 0.6873,
+          "mean_reduction": 0.6878,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "dense": {
+          "compressed": {
+            "chars": 254,
+            "words": 33,
+            "token_estimate": 53.75,
+            "char_estimate": 63.5,
+            "word_estimate": 44.0
+          },
+          "char_reduction": 0.653,
+          "word_reduction": 0.736,
+          "token_reduction": 0.6926,
+          "mean_reduction": 0.6939,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        }
+      }
+    },
+    {
+      "id": "cr-03",
+      "category": "code-review",
+      "baseline": {
+        "chars": 709,
+        "words": 122,
+        "token_estimate": 169.96,
+        "char_estimate": 177.25,
+        "word_estimate": 162.67
+      },
+      "modes": {
+        "spartan": {
+          "compressed": {
+            "chars": 239,
+            "words": 39,
+            "token_estimate": 55.88,
+            "char_estimate": 59.75,
+            "word_estimate": 52.0
+          },
+          "char_reduction": 0.6629,
+          "word_reduction": 0.6803,
+          "token_reduction": 0.6712,
+          "mean_reduction": 0.6715,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "caveman": {
+          "compressed": {
+            "chars": 147,
+            "words": 24,
+            "token_estimate": 34.38,
+            "char_estimate": 36.75,
+            "word_estimate": 32.0
+          },
+          "char_reduction": 0.7927,
+          "word_reduction": 0.8033,
+          "token_reduction": 0.7977,
+          "mean_reduction": 0.7979,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "telegraph": {
+          "compressed": {
+            "chars": 171,
+            "words": 25,
+            "token_estimate": 38.04,
+            "char_estimate": 42.75,
+            "word_estimate": 33.33
+          },
+          "char_reduction": 0.7588,
+          "word_reduction": 0.7951,
+          "token_reduction": 0.7762,
+          "mean_reduction": 0.7767,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "tweet": {
+          "compressed": {
+            "chars": 202,
+            "words": 36,
+            "token_estimate": 49.25,
+            "char_estimate": 50.5,
+            "word_estimate": 48.0
+          },
+          "char_reduction": 0.7151,
+          "word_reduction": 0.7049,
+          "token_reduction": 0.7102,
+          "mean_reduction": 0.7101,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "headline": {
+          "compressed": {
+            "chars": 189,
+            "words": 26,
+            "token_estimate": 40.96,
+            "char_estimate": 47.25,
+            "word_estimate": 34.67
+          },
+          "char_reduction": 0.7334,
+          "word_reduction": 0.7869,
+          "token_reduction": 0.759,
+          "mean_reduction": 0.7598,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "bullet": {
+          "compressed": {
+            "chars": 232,
+            "words": 38,
+            "token_estimate": 54.33,
+            "char_estimate": 58.0,
+            "word_estimate": 50.67
+          },
+          "char_reduction": 0.6728,
+          "word_reduction": 0.6885,
+          "token_reduction": 0.6803,
+          "mean_reduction": 0.6805,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "schema": {
+          "compressed": {
+            "chars": 229,
+            "words": 35,
+            "token_estimate": 51.96,
+            "char_estimate": 57.25,
+            "word_estimate": 46.67
+          },
+          "char_reduction": 0.677,
+          "word_reduction": 0.7131,
+          "token_reduction": 0.6943,
+          "mean_reduction": 0.6948,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "zen": {
+          "compressed": {
+            "chars": 152,
+            "words": 25,
+            "token_estimate": 35.67,
+            "char_estimate": 38.0,
+            "word_estimate": 33.33
+          },
+          "char_reduction": 0.7856,
+          "word_reduction": 0.7951,
+          "token_reduction": 0.7901,
+          "mean_reduction": 0.7903,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "engineer": {
+          "compressed": {
+            "chars": 195,
+            "words": 33,
+            "token_estimate": 46.38,
+            "char_estimate": 48.75,
+            "word_estimate": 44.0
+          },
+          "char_reduction": 0.725,
+          "word_reduction": 0.7295,
+          "token_reduction": 0.7271,
+          "mean_reduction": 0.7272,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "dense": {
+          "compressed": {
+            "chars": 181,
+            "words": 27,
+            "token_estimate": 40.62,
+            "char_estimate": 45.25,
+            "word_estimate": 36.0
+          },
+          "char_reduction": 0.7447,
+          "word_reduction": 0.7787,
+          "token_reduction": 0.761,
+          "mean_reduction": 0.7615,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        }
+      }
+    },
+    {
+      "id": "cr-04",
+      "category": "code-review",
+      "baseline": {
+        "chars": 671,
+        "words": 121,
+        "token_estimate": 164.54,
+        "char_estimate": 167.75,
+        "word_estimate": 161.33
+      },
+      "modes": {
+        "spartan": {
+          "compressed": {
+            "chars": 296,
+            "words": 45,
+            "token_estimate": 67.0,
+            "char_estimate": 74.0,
+            "word_estimate": 60.0
+          },
+          "char_reduction": 0.5589,
+          "word_reduction": 0.6281,
+          "token_reduction": 0.5928,
+          "mean_reduction": 0.5933,
+          "preservation": {
+            "inline_code": {
+              "expected": 3,
+              "preserved": 3,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "caveman": {
+          "compressed": {
+            "chars": 182,
+            "words": 30,
+            "token_estimate": 42.75,
+            "char_estimate": 45.5,
+            "word_estimate": 40.0
+          },
+          "char_reduction": 0.7288,
+          "word_reduction": 0.7521,
+          "token_reduction": 0.7402,
+          "mean_reduction": 0.7403,
+          "preservation": {
+            "inline_code": {
+              "expected": 3,
+              "preserved": 2,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "telegraph": {
+          "compressed": {
+            "chars": 195,
+            "words": 32,
+            "token_estimate": 45.71,
+            "char_estimate": 48.75,
+            "word_estimate": 42.67
+          },
+          "char_reduction": 0.7094,
+          "word_reduction": 0.7355,
+          "token_reduction": 0.7222,
+          "mean_reduction": 0.7224,
+          "preservation": {
+            "inline_code": {
+              "expected": 3,
+              "preserved": 2,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "tweet": {
+          "compressed": {
+            "chars": 194,
+            "words": 33,
+            "token_estimate": 46.25,
+            "char_estimate": 48.5,
+            "word_estimate": 44.0
+          },
+          "char_reduction": 0.7109,
+          "word_reduction": 0.7273,
+          "token_reduction": 0.7189,
+          "mean_reduction": 0.719,
+          "preservation": {
+            "inline_code": {
+              "expected": 3,
+              "preserved": 2,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "headline": {
+          "compressed": {
+            "chars": 207,
+            "words": 32,
+            "token_estimate": 47.21,
+            "char_estimate": 51.75,
+            "word_estimate": 42.67
+          },
+          "char_reduction": 0.6915,
+          "word_reduction": 0.7355,
+          "token_reduction": 0.7131,
+          "mean_reduction": 0.7134,
+          "preservation": {
+            "inline_code": {
+              "expected": 3,
+              "preserved": 2,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "bullet": {
+          "compressed": {
+            "chars": 273,
+            "words": 47,
+            "token_estimate": 65.46,
+            "char_estimate": 68.25,
+            "word_estimate": 62.67
+          },
+          "char_reduction": 0.5931,
+          "word_reduction": 0.6116,
+          "token_reduction": 0.6022,
+          "mean_reduction": 0.6023,
+          "preservation": {
+            "inline_code": {
+              "expected": 3,
+              "preserved": 2,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "schema": {
+          "compressed": {
+            "chars": 226,
+            "words": 38,
+            "token_estimate": 53.58,
+            "char_estimate": 56.5,
+            "word_estimate": 50.67
+          },
+          "char_reduction": 0.6632,
+          "word_reduction": 0.686,
+          "token_reduction": 0.6744,
+          "mean_reduction": 0.6745,
+          "preservation": {
+            "inline_code": {
+              "expected": 3,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "zen": {
+          "compressed": {
+            "chars": 154,
+            "words": 27,
+            "token_estimate": 37.25,
+            "char_estimate": 38.5,
+            "word_estimate": 36.0
+          },
+          "char_reduction": 0.7705,
+          "word_reduction": 0.7769,
+          "token_reduction": 0.7736,
+          "mean_reduction": 0.7737,
+          "preservation": {
+            "inline_code": {
+              "expected": 3,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "engineer": {
+          "compressed": {
+            "chars": 165,
+            "words": 28,
+            "token_estimate": 39.29,
+            "char_estimate": 41.25,
+            "word_estimate": 37.33
+          },
+          "char_reduction": 0.7541,
+          "word_reduction": 0.7686,
+          "token_reduction": 0.7612,
+          "mean_reduction": 0.7613,
+          "preservation": {
+            "inline_code": {
+              "expected": 3,
+              "preserved": 2,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "dense": {
+          "compressed": {
+            "chars": 165,
+            "words": 23,
+            "token_estimate": 35.96,
+            "char_estimate": 41.25,
+            "word_estimate": 30.67
+          },
+          "char_reduction": 0.7541,
+          "word_reduction": 0.8099,
+          "token_reduction": 0.7815,
+          "mean_reduction": 0.7818,
+          "preservation": {
+            "inline_code": {
+              "expected": 3,
+              "preserved": 2,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        }
+      }
+    },
+    {
+      "id": "db-01",
+      "category": "debugging",
+      "baseline": {
+        "chars": 883,
+        "words": 141,
+        "token_estimate": 204.38,
+        "char_estimate": 220.75,
+        "word_estimate": 188.0
+      },
+      "modes": {
+        "spartan": {
+          "compressed": {
+            "chars": 365,
+            "words": 49,
+            "token_estimate": 78.29,
+            "char_estimate": 91.25,
+            "word_estimate": 65.33
+          },
+          "char_reduction": 0.5866,
+          "word_reduction": 0.6525,
+          "token_reduction": 0.6169,
+          "mean_reduction": 0.6187,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "caveman": {
+          "compressed": {
+            "chars": 258,
+            "words": 41,
+            "token_estimate": 59.58,
+            "char_estimate": 64.5,
+            "word_estimate": 54.67
+          },
+          "char_reduction": 0.7078,
+          "word_reduction": 0.7092,
+          "token_reduction": 0.7085,
+          "mean_reduction": 0.7085,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "telegraph": {
+          "compressed": {
+            "chars": 289,
+            "words": 38,
+            "token_estimate": 61.46,
+            "char_estimate": 72.25,
+            "word_estimate": 50.67
+          },
+          "char_reduction": 0.6727,
+          "word_reduction": 0.7305,
+          "token_reduction": 0.6993,
+          "mean_reduction": 0.7008,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "tweet": {
+          "compressed": {
+            "chars": 254,
+            "words": 35,
+            "token_estimate": 55.08,
+            "char_estimate": 63.5,
+            "word_estimate": 46.67
+          },
+          "char_reduction": 0.7123,
+          "word_reduction": 0.7518,
+          "token_reduction": 0.7305,
+          "mean_reduction": 0.7315,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "headline": {
+          "compressed": {
+            "chars": 304,
+            "words": 40,
+            "token_estimate": 64.67,
+            "char_estimate": 76.0,
+            "word_estimate": 53.33
+          },
+          "char_reduction": 0.6557,
+          "word_reduction": 0.7163,
+          "token_reduction": 0.6836,
+          "mean_reduction": 0.6852,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "bullet": {
+          "compressed": {
+            "chars": 439,
+            "words": 64,
+            "token_estimate": 97.54,
+            "char_estimate": 109.75,
+            "word_estimate": 85.33
+          },
+          "char_reduction": 0.5028,
+          "word_reduction": 0.5461,
+          "token_reduction": 0.5228,
+          "mean_reduction": 0.5239,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "schema": {
+          "compressed": {
+            "chars": 280,
+            "words": 35,
+            "token_estimate": 58.33,
+            "char_estimate": 70.0,
+            "word_estimate": 46.67
+          },
+          "char_reduction": 0.6829,
+          "word_reduction": 0.7518,
+          "token_reduction": 0.7146,
+          "mean_reduction": 0.7164,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "zen": {
+          "compressed": {
+            "chars": 235,
+            "words": 31,
+            "token_estimate": 50.04,
+            "char_estimate": 58.75,
+            "word_estimate": 41.33
+          },
+          "char_reduction": 0.7339,
+          "word_reduction": 0.7801,
+          "token_reduction": 0.7552,
+          "mean_reduction": 0.7564,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "engineer": {
+          "compressed": {
+            "chars": 265,
+            "words": 39,
+            "token_estimate": 59.12,
+            "char_estimate": 66.25,
+            "word_estimate": 52.0
+          },
+          "char_reduction": 0.6999,
+          "word_reduction": 0.7234,
+          "token_reduction": 0.7107,
+          "mean_reduction": 0.7113,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "dense": {
+          "compressed": {
+            "chars": 260,
+            "words": 32,
+            "token_estimate": 53.83,
+            "char_estimate": 65.0,
+            "word_estimate": 42.67
+          },
+          "char_reduction": 0.7055,
+          "word_reduction": 0.773,
+          "token_reduction": 0.7366,
+          "mean_reduction": 0.7384,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        }
+      }
+    },
+    {
+      "id": "db-02",
+      "category": "debugging",
+      "baseline": {
+        "chars": 855,
+        "words": 139,
+        "token_estimate": 199.54,
+        "char_estimate": 213.75,
+        "word_estimate": 185.33
+      },
+      "modes": {
+        "spartan": {
+          "compressed": {
+            "chars": 427,
+            "words": 65,
+            "token_estimate": 96.71,
+            "char_estimate": 106.75,
+            "word_estimate": 86.67
+          },
+          "char_reduction": 0.5006,
+          "word_reduction": 0.5324,
+          "token_reduction": 0.5153,
+          "mean_reduction": 0.5161,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "caveman": {
+          "compressed": {
+            "chars": 219,
+            "words": 31,
+            "token_estimate": 48.04,
+            "char_estimate": 54.75,
+            "word_estimate": 41.33
+          },
+          "char_reduction": 0.7439,
+          "word_reduction": 0.777,
+          "token_reduction": 0.7592,
+          "mean_reduction": 0.76,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "telegraph": {
+          "compressed": {
+            "chars": 246,
+            "words": 35,
+            "token_estimate": 54.08,
+            "char_estimate": 61.5,
+            "word_estimate": 46.67
+          },
+          "char_reduction": 0.7123,
+          "word_reduction": 0.7482,
+          "token_reduction": 0.729,
+          "mean_reduction": 0.7298,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "tweet": {
+          "compressed": {
+            "chars": 197,
+            "words": 24,
+            "token_estimate": 40.62,
+            "char_estimate": 49.25,
+            "word_estimate": 32.0
+          },
+          "char_reduction": 0.7696,
+          "word_reduction": 0.8273,
+          "token_reduction": 0.7964,
+          "mean_reduction": 0.7978,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "headline": {
+          "compressed": {
+            "chars": 273,
+            "words": 37,
+            "token_estimate": 58.79,
+            "char_estimate": 68.25,
+            "word_estimate": 49.33
+          },
+          "char_reduction": 0.6807,
+          "word_reduction": 0.7338,
+          "token_reduction": 0.7054,
+          "mean_reduction": 0.7066,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "bullet": {
+          "compressed": {
+            "chars": 373,
+            "words": 57,
+            "token_estimate": 84.62,
+            "char_estimate": 93.25,
+            "word_estimate": 76.0
+          },
+          "char_reduction": 0.5637,
+          "word_reduction": 0.5899,
+          "token_reduction": 0.5759,
+          "mean_reduction": 0.5765,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "schema": {
+          "compressed": {
+            "chars": 308,
+            "words": 38,
+            "token_estimate": 63.83,
+            "char_estimate": 77.0,
+            "word_estimate": 50.67
+          },
+          "char_reduction": 0.6398,
+          "word_reduction": 0.7266,
+          "token_reduction": 0.6801,
+          "mean_reduction": 0.6822,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "zen": {
+          "compressed": {
+            "chars": 169,
+            "words": 24,
+            "token_estimate": 37.12,
+            "char_estimate": 42.25,
+            "word_estimate": 32.0
+          },
+          "char_reduction": 0.8023,
+          "word_reduction": 0.8273,
+          "token_reduction": 0.814,
+          "mean_reduction": 0.8145,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "engineer": {
+          "compressed": {
+            "chars": 231,
+            "words": 35,
+            "token_estimate": 52.21,
+            "char_estimate": 57.75,
+            "word_estimate": 46.67
+          },
+          "char_reduction": 0.7298,
+          "word_reduction": 0.7482,
+          "token_reduction": 0.7383,
+          "mean_reduction": 0.7388,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "dense": {
+          "compressed": {
+            "chars": 197,
+            "words": 26,
+            "token_estimate": 41.96,
+            "char_estimate": 49.25,
+            "word_estimate": 34.67
+          },
+          "char_reduction": 0.7696,
+          "word_reduction": 0.8129,
+          "token_reduction": 0.7897,
+          "mean_reduction": 0.7908,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        }
+      }
+    },
+    {
+      "id": "db-03",
+      "category": "debugging",
+      "baseline": {
+        "chars": 889,
+        "words": 150,
+        "token_estimate": 211.12,
+        "char_estimate": 222.25,
+        "word_estimate": 200.0
+      },
+      "modes": {
+        "spartan": {
+          "compressed": {
+            "chars": 406,
+            "words": 68,
+            "token_estimate": 96.08,
+            "char_estimate": 101.5,
+            "word_estimate": 90.67
+          },
+          "char_reduction": 0.5433,
+          "word_reduction": 0.5467,
+          "token_reduction": 0.5449,
+          "mean_reduction": 0.545,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 5,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "caveman": {
+          "compressed": {
+            "chars": 240,
+            "words": 40,
+            "token_estimate": 56.67,
+            "char_estimate": 60.0,
+            "word_estimate": 53.33
+          },
+          "char_reduction": 0.73,
+          "word_reduction": 0.7333,
+          "token_reduction": 0.7316,
+          "mean_reduction": 0.7316,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 5,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "telegraph": {
+          "compressed": {
+            "chars": 296,
+            "words": 46,
+            "token_estimate": 67.67,
+            "char_estimate": 74.0,
+            "word_estimate": 61.33
+          },
+          "char_reduction": 0.667,
+          "word_reduction": 0.6933,
+          "token_reduction": 0.6795,
+          "mean_reduction": 0.6799,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 5,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "tweet": {
+          "compressed": {
+            "chars": 245,
+            "words": 39,
+            "token_estimate": 56.62,
+            "char_estimate": 61.25,
+            "word_estimate": 52.0
+          },
+          "char_reduction": 0.7244,
+          "word_reduction": 0.74,
+          "token_reduction": 0.7318,
+          "mean_reduction": 0.7321,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 4,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "headline": {
+          "compressed": {
+            "chars": 240,
+            "words": 34,
+            "token_estimate": 52.67,
+            "char_estimate": 60.0,
+            "word_estimate": 45.33
+          },
+          "char_reduction": 0.73,
+          "word_reduction": 0.7733,
+          "token_reduction": 0.7505,
+          "mean_reduction": 0.7513,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 3,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "bullet": {
+          "compressed": {
+            "chars": 377,
+            "words": 63,
+            "token_estimate": 89.12,
+            "char_estimate": 94.25,
+            "word_estimate": 84.0
+          },
+          "char_reduction": 0.5759,
+          "word_reduction": 0.58,
+          "token_reduction": 0.5779,
+          "mean_reduction": 0.5779,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 5,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "schema": {
+          "compressed": {
+            "chars": 289,
+            "words": 40,
+            "token_estimate": 62.79,
+            "char_estimate": 72.25,
+            "word_estimate": 53.33
+          },
+          "char_reduction": 0.6749,
+          "word_reduction": 0.7333,
+          "token_reduction": 0.7026,
+          "mean_reduction": 0.7036,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "zen": {
+          "compressed": {
+            "chars": 179,
+            "words": 31,
+            "token_estimate": 43.04,
+            "char_estimate": 44.75,
+            "word_estimate": 41.33
+          },
+          "char_reduction": 0.7987,
+          "word_reduction": 0.7933,
+          "token_reduction": 0.7961,
+          "mean_reduction": 0.796,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 2,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "engineer": {
+          "compressed": {
+            "chars": 237,
+            "words": 41,
+            "token_estimate": 56.96,
+            "char_estimate": 59.25,
+            "word_estimate": 54.67
+          },
+          "char_reduction": 0.7334,
+          "word_reduction": 0.7267,
+          "token_reduction": 0.7302,
+          "mean_reduction": 0.7301,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 3,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "dense": {
+          "compressed": {
+            "chars": 222,
+            "words": 27,
+            "token_estimate": 45.75,
+            "char_estimate": 55.5,
+            "word_estimate": 36.0
+          },
+          "char_reduction": 0.7503,
+          "word_reduction": 0.82,
+          "token_reduction": 0.7833,
+          "mean_reduction": 0.7845,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 5,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        }
+      }
+    },
+    {
+      "id": "db-04",
+      "category": "debugging",
+      "baseline": {
+        "chars": 894,
+        "words": 132,
+        "token_estimate": 199.75,
+        "char_estimate": 223.5,
+        "word_estimate": 176.0
+      },
+      "modes": {
+        "spartan": {
+          "compressed": {
+            "chars": 288,
+            "words": 34,
+            "token_estimate": 58.67,
+            "char_estimate": 72.0,
+            "word_estimate": 45.33
+          },
+          "char_reduction": 0.6779,
+          "word_reduction": 0.7424,
+          "token_reduction": 0.7063,
+          "mean_reduction": 0.7089,
+          "preservation": {
+            "inline_code": {
+              "expected": 7,
+              "preserved": 5,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 4,
+              "preserved": 4,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "caveman": {
+          "compressed": {
+            "chars": 215,
+            "words": 23,
+            "token_estimate": 42.21,
+            "char_estimate": 53.75,
+            "word_estimate": 30.67
+          },
+          "char_reduction": 0.7595,
+          "word_reduction": 0.8258,
+          "token_reduction": 0.7887,
+          "mean_reduction": 0.7913,
+          "preservation": {
+            "inline_code": {
+              "expected": 7,
+              "preserved": 4,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 4,
+              "preserved": 4,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "telegraph": {
+          "compressed": {
+            "chars": 246,
+            "words": 30,
+            "token_estimate": 50.75,
+            "char_estimate": 61.5,
+            "word_estimate": 40.0
+          },
+          "char_reduction": 0.7248,
+          "word_reduction": 0.7727,
+          "token_reduction": 0.7459,
+          "mean_reduction": 0.7478,
+          "preservation": {
+            "inline_code": {
+              "expected": 7,
+              "preserved": 4,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 4,
+              "preserved": 4,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "tweet": {
+          "compressed": {
+            "chars": 232,
+            "words": 25,
+            "token_estimate": 45.67,
+            "char_estimate": 58.0,
+            "word_estimate": 33.33
+          },
+          "char_reduction": 0.7405,
+          "word_reduction": 0.8106,
+          "token_reduction": 0.7714,
+          "mean_reduction": 0.7742,
+          "preservation": {
+            "inline_code": {
+              "expected": 7,
+              "preserved": 4,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 4,
+              "preserved": 4,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "headline": {
+          "compressed": {
+            "chars": 295,
+            "words": 35,
+            "token_estimate": 60.21,
+            "char_estimate": 73.75,
+            "word_estimate": 46.67
+          },
+          "char_reduction": 0.67,
+          "word_reduction": 0.7348,
+          "token_reduction": 0.6986,
+          "mean_reduction": 0.7011,
+          "preservation": {
+            "inline_code": {
+              "expected": 7,
+              "preserved": 4,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 4,
+              "preserved": 4,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "bullet": {
+          "compressed": {
+            "chars": 367,
+            "words": 41,
+            "token_estimate": 73.21,
+            "char_estimate": 91.75,
+            "word_estimate": 54.67
+          },
+          "char_reduction": 0.5895,
+          "word_reduction": 0.6894,
+          "token_reduction": 0.6335,
+          "mean_reduction": 0.6375,
+          "preservation": {
+            "inline_code": {
+              "expected": 7,
+              "preserved": 3,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 4,
+              "preserved": 4,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "schema": {
+          "compressed": {
+            "chars": 295,
+            "words": 26,
+            "token_estimate": 54.21,
+            "char_estimate": 73.75,
+            "word_estimate": 34.67
+          },
+          "char_reduction": 0.67,
+          "word_reduction": 0.803,
+          "token_reduction": 0.7286,
+          "mean_reduction": 0.7339,
+          "preservation": {
+            "inline_code": {
+              "expected": 7,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 4,
+              "preserved": 4,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "zen": {
+          "compressed": {
+            "chars": 190,
+            "words": 25,
+            "token_estimate": 40.42,
+            "char_estimate": 47.5,
+            "word_estimate": 33.33
+          },
+          "char_reduction": 0.7875,
+          "word_reduction": 0.8106,
+          "token_reduction": 0.7976,
+          "mean_reduction": 0.7986,
+          "preservation": {
+            "inline_code": {
+              "expected": 7,
+              "preserved": 1,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 4,
+              "preserved": 1,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "engineer": {
+          "compressed": {
+            "chars": 225,
+            "words": 26,
+            "token_estimate": 45.46,
+            "char_estimate": 56.25,
+            "word_estimate": 34.67
+          },
+          "char_reduction": 0.7483,
+          "word_reduction": 0.803,
+          "token_reduction": 0.7724,
+          "mean_reduction": 0.7746,
+          "preservation": {
+            "inline_code": {
+              "expected": 7,
+              "preserved": 4,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 4,
+              "preserved": 4,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "dense": {
+          "compressed": {
+            "chars": 242,
+            "words": 24,
+            "token_estimate": 46.25,
+            "char_estimate": 60.5,
+            "word_estimate": 32.0
+          },
+          "char_reduction": 0.7293,
+          "word_reduction": 0.8182,
+          "token_reduction": 0.7685,
+          "mean_reduction": 0.772,
+          "preservation": {
+            "inline_code": {
+              "expected": 7,
+              "preserved": 4,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 4,
+              "preserved": 4,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        }
+      }
+    },
+    {
+      "id": "ar-01",
+      "category": "architecture",
+      "baseline": {
+        "chars": 1081,
+        "words": 177,
+        "token_estimate": 253.12,
+        "char_estimate": 270.25,
+        "word_estimate": 236.0
+      },
+      "modes": {
+        "spartan": {
+          "compressed": {
+            "chars": 396,
+            "words": 60,
+            "token_estimate": 89.5,
+            "char_estimate": 99.0,
+            "word_estimate": 80.0
+          },
+          "char_reduction": 0.6337,
+          "word_reduction": 0.661,
+          "token_reduction": 0.6464,
+          "mean_reduction": 0.647,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "caveman": {
+          "compressed": {
+            "chars": 230,
+            "words": 31,
+            "token_estimate": 49.42,
+            "char_estimate": 57.5,
+            "word_estimate": 41.33
+          },
+          "char_reduction": 0.7872,
+          "word_reduction": 0.8249,
+          "token_reduction": 0.8048,
+          "mean_reduction": 0.8056,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "telegraph": {
+          "compressed": {
+            "chars": 248,
+            "words": 34,
+            "token_estimate": 53.67,
+            "char_estimate": 62.0,
+            "word_estimate": 45.33
+          },
+          "char_reduction": 0.7706,
+          "word_reduction": 0.8079,
+          "token_reduction": 0.788,
+          "mean_reduction": 0.7888,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "tweet": {
+          "compressed": {
+            "chars": 239,
+            "words": 35,
+            "token_estimate": 53.21,
+            "char_estimate": 59.75,
+            "word_estimate": 46.67
+          },
+          "char_reduction": 0.7789,
+          "word_reduction": 0.8023,
+          "token_reduction": 0.7898,
+          "mean_reduction": 0.7903,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "headline": {
+          "compressed": {
+            "chars": 256,
+            "words": 39,
+            "token_estimate": 58.0,
+            "char_estimate": 64.0,
+            "word_estimate": 52.0
+          },
+          "char_reduction": 0.7632,
+          "word_reduction": 0.7797,
+          "token_reduction": 0.7709,
+          "mean_reduction": 0.7712,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "bullet": {
+          "compressed": {
+            "chars": 425,
+            "words": 64,
+            "token_estimate": 95.79,
+            "char_estimate": 106.25,
+            "word_estimate": 85.33
+          },
+          "char_reduction": 0.6068,
+          "word_reduction": 0.6384,
+          "token_reduction": 0.6216,
+          "mean_reduction": 0.6223,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "schema": {
+          "compressed": {
+            "chars": 400,
+            "words": 53,
+            "token_estimate": 85.33,
+            "char_estimate": 100.0,
+            "word_estimate": 70.67
+          },
+          "char_reduction": 0.63,
+          "word_reduction": 0.7006,
+          "token_reduction": 0.6629,
+          "mean_reduction": 0.6645,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 0,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "zen": {
+          "compressed": {
+            "chars": 234,
+            "words": 38,
+            "token_estimate": 54.58,
+            "char_estimate": 58.5,
+            "word_estimate": 50.67
+          },
+          "char_reduction": 0.7835,
+          "word_reduction": 0.7853,
+          "token_reduction": 0.7844,
+          "mean_reduction": 0.7844,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "engineer": {
+          "compressed": {
+            "chars": 217,
+            "words": 36,
+            "token_estimate": 51.12,
+            "char_estimate": 54.25,
+            "word_estimate": 48.0
+          },
+          "char_reduction": 0.7993,
+          "word_reduction": 0.7966,
+          "token_reduction": 0.798,
+          "mean_reduction": 0.798,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "dense": {
+          "compressed": {
+            "chars": 238,
+            "words": 34,
+            "token_estimate": 52.42,
+            "char_estimate": 59.5,
+            "word_estimate": 45.33
+          },
+          "char_reduction": 0.7798,
+          "word_reduction": 0.8079,
+          "token_reduction": 0.7929,
+          "mean_reduction": 0.7935,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 2,
+              "preserved": 2,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        }
+      }
+    },
+    {
+      "id": "ar-02",
+      "category": "architecture",
+      "baseline": {
+        "chars": 954,
+        "words": 147,
+        "token_estimate": 217.25,
+        "char_estimate": 238.5,
+        "word_estimate": 196.0
+      },
+      "modes": {
+        "spartan": {
+          "compressed": {
+            "chars": 280,
+            "words": 36,
+            "token_estimate": 59.0,
+            "char_estimate": 70.0,
+            "word_estimate": 48.0
+          },
+          "char_reduction": 0.7065,
+          "word_reduction": 0.7551,
+          "token_reduction": 0.7284,
+          "mean_reduction": 0.73,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "caveman": {
+          "compressed": {
+            "chars": 160,
+            "words": 19,
+            "token_estimate": 32.67,
+            "char_estimate": 40.0,
+            "word_estimate": 25.33
+          },
+          "char_reduction": 0.8323,
+          "word_reduction": 0.8707,
+          "token_reduction": 0.8496,
+          "mean_reduction": 0.8509,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "telegraph": {
+          "compressed": {
+            "chars": 162,
+            "words": 23,
+            "token_estimate": 35.58,
+            "char_estimate": 40.5,
+            "word_estimate": 30.67
+          },
+          "char_reduction": 0.8302,
+          "word_reduction": 0.8435,
+          "token_reduction": 0.8362,
+          "mean_reduction": 0.8367,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "tweet": {
+          "compressed": {
+            "chars": 201,
+            "words": 33,
+            "token_estimate": 47.12,
+            "char_estimate": 50.25,
+            "word_estimate": 44.0
+          },
+          "char_reduction": 0.7893,
+          "word_reduction": 0.7755,
+          "token_reduction": 0.7831,
+          "mean_reduction": 0.7826,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "headline": {
+          "compressed": {
+            "chars": 224,
+            "words": 29,
+            "token_estimate": 47.33,
+            "char_estimate": 56.0,
+            "word_estimate": 38.67
+          },
+          "char_reduction": 0.7652,
+          "word_reduction": 0.8027,
+          "token_reduction": 0.7821,
+          "mean_reduction": 0.7834,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "bullet": {
+          "compressed": {
+            "chars": 381,
+            "words": 57,
+            "token_estimate": 85.62,
+            "char_estimate": 95.25,
+            "word_estimate": 76.0
+          },
+          "char_reduction": 0.6006,
+          "word_reduction": 0.6122,
+          "token_reduction": 0.6059,
+          "mean_reduction": 0.6063,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "schema": {
+          "compressed": {
+            "chars": 341,
+            "words": 43,
+            "token_estimate": 71.29,
+            "char_estimate": 85.25,
+            "word_estimate": 57.33
+          },
+          "char_reduction": 0.6426,
+          "word_reduction": 0.7075,
+          "token_reduction": 0.6719,
+          "mean_reduction": 0.674,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "zen": {
+          "compressed": {
+            "chars": 127,
+            "words": 18,
+            "token_estimate": 27.88,
+            "char_estimate": 31.75,
+            "word_estimate": 24.0
+          },
+          "char_reduction": 0.8669,
+          "word_reduction": 0.8776,
+          "token_reduction": 0.8717,
+          "mean_reduction": 0.872,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "engineer": {
+          "compressed": {
+            "chars": 167,
+            "words": 25,
+            "token_estimate": 37.54,
+            "char_estimate": 41.75,
+            "word_estimate": 33.33
+          },
+          "char_reduction": 0.8249,
+          "word_reduction": 0.8299,
+          "token_reduction": 0.8272,
+          "mean_reduction": 0.8274,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "dense": {
+          "compressed": {
+            "chars": 150,
+            "words": 20,
+            "token_estimate": 32.08,
+            "char_estimate": 37.5,
+            "word_estimate": 26.67
+          },
+          "char_reduction": 0.8428,
+          "word_reduction": 0.8639,
+          "token_reduction": 0.8523,
+          "mean_reduction": 0.853,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        }
+      }
+    },
+    {
+      "id": "ar-03",
+      "category": "architecture",
+      "baseline": {
+        "chars": 1074,
+        "words": 162,
+        "token_estimate": 242.25,
+        "char_estimate": 268.5,
+        "word_estimate": 216.0
+      },
+      "modes": {
+        "spartan": {
+          "compressed": {
+            "chars": 377,
+            "words": 52,
+            "token_estimate": 81.79,
+            "char_estimate": 94.25,
+            "word_estimate": 69.33
+          },
+          "char_reduction": 0.649,
+          "word_reduction": 0.679,
+          "token_reduction": 0.6624,
+          "mean_reduction": 0.6635,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "caveman": {
+          "compressed": {
+            "chars": 214,
+            "words": 29,
+            "token_estimate": 46.08,
+            "char_estimate": 53.5,
+            "word_estimate": 38.67
+          },
+          "char_reduction": 0.8007,
+          "word_reduction": 0.821,
+          "token_reduction": 0.8098,
+          "mean_reduction": 0.8105,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "telegraph": {
+          "compressed": {
+            "chars": 234,
+            "words": 32,
+            "token_estimate": 50.58,
+            "char_estimate": 58.5,
+            "word_estimate": 42.67
+          },
+          "char_reduction": 0.7821,
+          "word_reduction": 0.8025,
+          "token_reduction": 0.7912,
+          "mean_reduction": 0.7919,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "tweet": {
+          "compressed": {
+            "chars": 233,
+            "words": 33,
+            "token_estimate": 51.12,
+            "char_estimate": 58.25,
+            "word_estimate": 44.0
+          },
+          "char_reduction": 0.7831,
+          "word_reduction": 0.7963,
+          "token_reduction": 0.789,
+          "mean_reduction": 0.7894,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "headline": {
+          "compressed": {
+            "chars": 334,
+            "words": 41,
+            "token_estimate": 69.08,
+            "char_estimate": 83.5,
+            "word_estimate": 54.67
+          },
+          "char_reduction": 0.689,
+          "word_reduction": 0.7469,
+          "token_reduction": 0.7148,
+          "mean_reduction": 0.7169,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "bullet": {
+          "compressed": {
+            "chars": 433,
+            "words": 63,
+            "token_estimate": 96.12,
+            "char_estimate": 108.25,
+            "word_estimate": 84.0
+          },
+          "char_reduction": 0.5968,
+          "word_reduction": 0.6111,
+          "token_reduction": 0.6032,
+          "mean_reduction": 0.6037,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "schema": {
+          "compressed": {
+            "chars": 392,
+            "words": 46,
+            "token_estimate": 79.67,
+            "char_estimate": 98.0,
+            "word_estimate": 61.33
+          },
+          "char_reduction": 0.635,
+          "word_reduction": 0.716,
+          "token_reduction": 0.6711,
+          "mean_reduction": 0.6741,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "zen": {
+          "compressed": {
+            "chars": 248,
+            "words": 37,
+            "token_estimate": 55.67,
+            "char_estimate": 62.0,
+            "word_estimate": 49.33
+          },
+          "char_reduction": 0.7691,
+          "word_reduction": 0.7716,
+          "token_reduction": 0.7702,
+          "mean_reduction": 0.7703,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "engineer": {
+          "compressed": {
+            "chars": 259,
+            "words": 38,
+            "token_estimate": 57.71,
+            "char_estimate": 64.75,
+            "word_estimate": 50.67
+          },
+          "char_reduction": 0.7588,
+          "word_reduction": 0.7654,
+          "token_reduction": 0.7618,
+          "mean_reduction": 0.762,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "dense": {
+          "compressed": {
+            "chars": 228,
+            "words": 29,
+            "token_estimate": 47.83,
+            "char_estimate": 57.0,
+            "word_estimate": 38.67
+          },
+          "char_reduction": 0.7877,
+          "word_reduction": 0.821,
+          "token_reduction": 0.8026,
+          "mean_reduction": 0.8038,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        }
+      }
+    },
+    {
+      "id": "ar-04",
+      "category": "architecture",
+      "baseline": {
+        "chars": 912,
+        "words": 151,
+        "token_estimate": 214.67,
+        "char_estimate": 228.0,
+        "word_estimate": 201.33
+      },
+      "modes": {
+        "spartan": {
+          "compressed": {
+            "chars": 404,
+            "words": 56,
+            "token_estimate": 87.83,
+            "char_estimate": 101.0,
+            "word_estimate": 74.67
+          },
+          "char_reduction": 0.557,
+          "word_reduction": 0.6291,
+          "token_reduction": 0.5909,
+          "mean_reduction": 0.5923,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 4,
+              "preserved": 4,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "caveman": {
+          "compressed": {
+            "chars": 251,
+            "words": 37,
+            "token_estimate": 56.04,
+            "char_estimate": 62.75,
+            "word_estimate": 49.33
+          },
+          "char_reduction": 0.7248,
+          "word_reduction": 0.755,
+          "token_reduction": 0.7389,
+          "mean_reduction": 0.7396,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 4,
+              "preserved": 4,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "telegraph": {
+          "compressed": {
+            "chars": 257,
+            "words": 37,
+            "token_estimate": 56.79,
+            "char_estimate": 64.25,
+            "word_estimate": 49.33
+          },
+          "char_reduction": 0.7182,
+          "word_reduction": 0.755,
+          "token_reduction": 0.7355,
+          "mean_reduction": 0.7362,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 4,
+              "preserved": 4,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "tweet": {
+          "compressed": {
+            "chars": 253,
+            "words": 38,
+            "token_estimate": 56.96,
+            "char_estimate": 63.25,
+            "word_estimate": 50.67
+          },
+          "char_reduction": 0.7226,
+          "word_reduction": 0.7483,
+          "token_reduction": 0.7347,
+          "mean_reduction": 0.7352,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 4,
+              "preserved": 4,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "headline": {
+          "compressed": {
+            "chars": 294,
+            "words": 44,
+            "token_estimate": 66.08,
+            "char_estimate": 73.5,
+            "word_estimate": 58.67
+          },
+          "char_reduction": 0.6776,
+          "word_reduction": 0.7086,
+          "token_reduction": 0.6922,
+          "mean_reduction": 0.6928,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 4,
+              "preserved": 4,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "bullet": {
+          "compressed": {
+            "chars": 486,
+            "words": 75,
+            "token_estimate": 110.75,
+            "char_estimate": 121.5,
+            "word_estimate": 100.0
+          },
+          "char_reduction": 0.4671,
+          "word_reduction": 0.5033,
+          "token_reduction": 0.4841,
+          "mean_reduction": 0.4848,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 4,
+              "preserved": 4,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "schema": {
+          "compressed": {
+            "chars": 392,
+            "words": 57,
+            "token_estimate": 87.0,
+            "char_estimate": 98.0,
+            "word_estimate": 76.0
+          },
+          "char_reduction": 0.5702,
+          "word_reduction": 0.6225,
+          "token_reduction": 0.5947,
+          "mean_reduction": 0.5958,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 4,
+              "preserved": 0,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "zen": {
+          "compressed": {
+            "chars": 220,
+            "words": 32,
+            "token_estimate": 48.83,
+            "char_estimate": 55.0,
+            "word_estimate": 42.67
+          },
+          "char_reduction": 0.7588,
+          "word_reduction": 0.7881,
+          "token_reduction": 0.7725,
+          "mean_reduction": 0.7731,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 4,
+              "preserved": 3,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "engineer": {
+          "compressed": {
+            "chars": 210,
+            "words": 35,
+            "token_estimate": 49.58,
+            "char_estimate": 52.5,
+            "word_estimate": 46.67
+          },
+          "char_reduction": 0.7697,
+          "word_reduction": 0.7682,
+          "token_reduction": 0.769,
+          "mean_reduction": 0.769,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 4,
+              "preserved": 4,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "dense": {
+          "compressed": {
+            "chars": 195,
+            "words": 24,
+            "token_estimate": 40.38,
+            "char_estimate": 48.75,
+            "word_estimate": 32.0
+          },
+          "char_reduction": 0.7862,
+          "word_reduction": 0.8411,
+          "token_reduction": 0.8119,
+          "mean_reduction": 0.813,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 4,
+              "preserved": 3,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        }
+      }
+    },
+    {
+      "id": "ln-01",
+      "category": "learning",
+      "baseline": {
+        "chars": 944,
+        "words": 146,
+        "token_estimate": 215.33,
+        "char_estimate": 236.0,
+        "word_estimate": 194.67
+      },
+      "modes": {
+        "spartan": {
+          "compressed": {
+            "chars": 386,
+            "words": 50,
+            "token_estimate": 81.58,
+            "char_estimate": 96.5,
+            "word_estimate": 66.67
+          },
+          "char_reduction": 0.5911,
+          "word_reduction": 0.6575,
+          "token_reduction": 0.6211,
+          "mean_reduction": 0.6233,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "caveman": {
+          "compressed": {
+            "chars": 236,
+            "words": 34,
+            "token_estimate": 52.17,
+            "char_estimate": 59.0,
+            "word_estimate": 45.33
+          },
+          "char_reduction": 0.75,
+          "word_reduction": 0.7671,
+          "token_reduction": 0.7577,
+          "mean_reduction": 0.7583,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "telegraph": {
+          "compressed": {
+            "chars": 266,
+            "words": 35,
+            "token_estimate": 56.58,
+            "char_estimate": 66.5,
+            "word_estimate": 46.67
+          },
+          "char_reduction": 0.7182,
+          "word_reduction": 0.7603,
+          "token_reduction": 0.7372,
+          "mean_reduction": 0.7386,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "tweet": {
+          "compressed": {
+            "chars": 223,
+            "words": 35,
+            "token_estimate": 51.21,
+            "char_estimate": 55.75,
+            "word_estimate": 46.67
+          },
+          "char_reduction": 0.7638,
+          "word_reduction": 0.7603,
+          "token_reduction": 0.7622,
+          "mean_reduction": 0.7621,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "headline": {
+          "compressed": {
+            "chars": 195,
+            "words": 27,
+            "token_estimate": 42.38,
+            "char_estimate": 48.75,
+            "word_estimate": 36.0
+          },
+          "char_reduction": 0.7934,
+          "word_reduction": 0.8151,
+          "token_reduction": 0.8032,
+          "mean_reduction": 0.8039,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "bullet": {
+          "compressed": {
+            "chars": 389,
+            "words": 59,
+            "token_estimate": 87.96,
+            "char_estimate": 97.25,
+            "word_estimate": 78.67
+          },
+          "char_reduction": 0.5879,
+          "word_reduction": 0.5959,
+          "token_reduction": 0.5915,
+          "mean_reduction": 0.5918,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "schema": {
+          "compressed": {
+            "chars": 248,
+            "words": 33,
+            "token_estimate": 53.0,
+            "char_estimate": 62.0,
+            "word_estimate": 44.0
+          },
+          "char_reduction": 0.7373,
+          "word_reduction": 0.774,
+          "token_reduction": 0.7539,
+          "mean_reduction": 0.755,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "zen": {
+          "compressed": {
+            "chars": 196,
+            "words": 36,
+            "token_estimate": 48.5,
+            "char_estimate": 49.0,
+            "word_estimate": 48.0
+          },
+          "char_reduction": 0.7924,
+          "word_reduction": 0.7534,
+          "token_reduction": 0.7748,
+          "mean_reduction": 0.7735,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "engineer": {
+          "compressed": {
+            "chars": 184,
+            "words": 29,
+            "token_estimate": 42.33,
+            "char_estimate": 46.0,
+            "word_estimate": 38.67
+          },
+          "char_reduction": 0.8051,
+          "word_reduction": 0.8014,
+          "token_reduction": 0.8034,
+          "mean_reduction": 0.8033,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "dense": {
+          "compressed": {
+            "chars": 243,
+            "words": 30,
+            "token_estimate": 50.38,
+            "char_estimate": 60.75,
+            "word_estimate": 40.0
+          },
+          "char_reduction": 0.7426,
+          "word_reduction": 0.7945,
+          "token_reduction": 0.766,
+          "mean_reduction": 0.7677,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        }
+      }
+    },
+    {
+      "id": "ln-02",
+      "category": "learning",
+      "baseline": {
+        "chars": 1074,
+        "words": 168,
+        "token_estimate": 246.25,
+        "char_estimate": 268.5,
+        "word_estimate": 224.0
+      },
+      "modes": {
+        "spartan": {
+          "compressed": {
+            "chars": 540,
+            "words": 74,
+            "token_estimate": 116.83,
+            "char_estimate": 135.0,
+            "word_estimate": 98.67
+          },
+          "char_reduction": 0.4972,
+          "word_reduction": 0.5595,
+          "token_reduction": 0.5256,
+          "mean_reduction": 0.5274,
+          "preservation": {
+            "inline_code": {
+              "expected": 1,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 3,
+              "preserved": 3,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "caveman": {
+          "compressed": {
+            "chars": 376,
+            "words": 56,
+            "token_estimate": 84.33,
+            "char_estimate": 94.0,
+            "word_estimate": 74.67
+          },
+          "char_reduction": 0.6499,
+          "word_reduction": 0.6667,
+          "token_reduction": 0.6575,
+          "mean_reduction": 0.658,
+          "preservation": {
+            "inline_code": {
+              "expected": 1,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 3,
+              "preserved": 3,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "telegraph": {
+          "compressed": {
+            "chars": 433,
+            "words": 56,
+            "token_estimate": 91.46,
+            "char_estimate": 108.25,
+            "word_estimate": 74.67
+          },
+          "char_reduction": 0.5968,
+          "word_reduction": 0.6667,
+          "token_reduction": 0.6286,
+          "mean_reduction": 0.6307,
+          "preservation": {
+            "inline_code": {
+              "expected": 1,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 3,
+              "preserved": 0,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "tweet": {
+          "compressed": {
+            "chars": 265,
+            "words": 35,
+            "token_estimate": 56.46,
+            "char_estimate": 66.25,
+            "word_estimate": 46.67
+          },
+          "char_reduction": 0.7533,
+          "word_reduction": 0.7917,
+          "token_reduction": 0.7707,
+          "mean_reduction": 0.7719,
+          "preservation": {
+            "inline_code": {
+              "expected": 1,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 3,
+              "preserved": 0,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "headline": {
+          "compressed": {
+            "chars": 258,
+            "words": 31,
+            "token_estimate": 52.92,
+            "char_estimate": 64.5,
+            "word_estimate": 41.33
+          },
+          "char_reduction": 0.7598,
+          "word_reduction": 0.8155,
+          "token_reduction": 0.7851,
+          "mean_reduction": 0.7868,
+          "preservation": {
+            "inline_code": {
+              "expected": 1,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 3,
+              "preserved": 3,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "bullet": {
+          "compressed": {
+            "chars": 485,
+            "words": 70,
+            "token_estimate": 107.29,
+            "char_estimate": 121.25,
+            "word_estimate": 93.33
+          },
+          "char_reduction": 0.5484,
+          "word_reduction": 0.5833,
+          "token_reduction": 0.5643,
+          "mean_reduction": 0.5654,
+          "preservation": {
+            "inline_code": {
+              "expected": 1,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 3,
+              "preserved": 3,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "schema": {
+          "compressed": {
+            "chars": 411,
+            "words": 53,
+            "token_estimate": 86.71,
+            "char_estimate": 102.75,
+            "word_estimate": 70.67
+          },
+          "char_reduction": 0.6173,
+          "word_reduction": 0.6845,
+          "token_reduction": 0.6479,
+          "mean_reduction": 0.6499,
+          "preservation": {
+            "inline_code": {
+              "expected": 1,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 3,
+              "preserved": 3,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "zen": {
+          "compressed": {
+            "chars": 310,
+            "words": 53,
+            "token_estimate": 74.08,
+            "char_estimate": 77.5,
+            "word_estimate": 70.67
+          },
+          "char_reduction": 0.7114,
+          "word_reduction": 0.6845,
+          "token_reduction": 0.6992,
+          "mean_reduction": 0.6984,
+          "preservation": {
+            "inline_code": {
+              "expected": 1,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 3,
+              "preserved": 0,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "engineer": {
+          "compressed": {
+            "chars": 271,
+            "words": 38,
+            "token_estimate": 59.21,
+            "char_estimate": 67.75,
+            "word_estimate": 50.67
+          },
+          "char_reduction": 0.7477,
+          "word_reduction": 0.7738,
+          "token_reduction": 0.7596,
+          "mean_reduction": 0.7603,
+          "preservation": {
+            "inline_code": {
+              "expected": 1,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 3,
+              "preserved": 3,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "dense": {
+          "compressed": {
+            "chars": 287,
+            "words": 37,
+            "token_estimate": 60.54,
+            "char_estimate": 71.75,
+            "word_estimate": 49.33
+          },
+          "char_reduction": 0.7328,
+          "word_reduction": 0.7798,
+          "token_reduction": 0.7542,
+          "mean_reduction": 0.7556,
+          "preservation": {
+            "inline_code": {
+              "expected": 1,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 3,
+              "preserved": 3,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        }
+      }
+    },
+    {
+      "id": "ln-03",
+      "category": "learning",
+      "baseline": {
+        "chars": 953,
+        "words": 156,
+        "token_estimate": 223.12,
+        "char_estimate": 238.25,
+        "word_estimate": 208.0
+      },
+      "modes": {
+        "spartan": {
+          "compressed": {
+            "chars": 423,
+            "words": 71,
+            "token_estimate": 100.21,
+            "char_estimate": 105.75,
+            "word_estimate": 94.67
+          },
+          "char_reduction": 0.5561,
+          "word_reduction": 0.5449,
+          "token_reduction": 0.5509,
+          "mean_reduction": 0.5506,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "caveman": {
+          "compressed": {
+            "chars": 282,
+            "words": 43,
+            "token_estimate": 63.92,
+            "char_estimate": 70.5,
+            "word_estimate": 57.33
+          },
+          "char_reduction": 0.7041,
+          "word_reduction": 0.7244,
+          "token_reduction": 0.7135,
+          "mean_reduction": 0.714,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "telegraph": {
+          "compressed": {
+            "chars": 374,
+            "words": 56,
+            "token_estimate": 84.08,
+            "char_estimate": 93.5,
+            "word_estimate": 74.67
+          },
+          "char_reduction": 0.6076,
+          "word_reduction": 0.641,
+          "token_reduction": 0.6232,
+          "mean_reduction": 0.6239,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "tweet": {
+          "compressed": {
+            "chars": 280,
+            "words": 47,
+            "token_estimate": 66.33,
+            "char_estimate": 70.0,
+            "word_estimate": 62.67
+          },
+          "char_reduction": 0.7062,
+          "word_reduction": 0.6987,
+          "token_reduction": 0.7027,
+          "mean_reduction": 0.7025,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "headline": {
+          "compressed": {
+            "chars": 304,
+            "words": 49,
+            "token_estimate": 70.67,
+            "char_estimate": 76.0,
+            "word_estimate": 65.33
+          },
+          "char_reduction": 0.681,
+          "word_reduction": 0.6859,
+          "token_reduction": 0.6833,
+          "mean_reduction": 0.6834,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "bullet": {
+          "compressed": {
+            "chars": 424,
+            "words": 67,
+            "token_estimate": 97.67,
+            "char_estimate": 106.0,
+            "word_estimate": 89.33
+          },
+          "char_reduction": 0.5551,
+          "word_reduction": 0.5705,
+          "token_reduction": 0.5623,
+          "mean_reduction": 0.5626,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "schema": {
+          "compressed": {
+            "chars": 347,
+            "words": 52,
+            "token_estimate": 78.04,
+            "char_estimate": 86.75,
+            "word_estimate": 69.33
+          },
+          "char_reduction": 0.6359,
+          "word_reduction": 0.6667,
+          "token_reduction": 0.6502,
+          "mean_reduction": 0.6509,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "zen": {
+          "compressed": {
+            "chars": 244,
+            "words": 42,
+            "token_estimate": 58.5,
+            "char_estimate": 61.0,
+            "word_estimate": 56.0
+          },
+          "char_reduction": 0.744,
+          "word_reduction": 0.7308,
+          "token_reduction": 0.7378,
+          "mean_reduction": 0.7375,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "engineer": {
+          "compressed": {
+            "chars": 297,
+            "words": 48,
+            "token_estimate": 69.12,
+            "char_estimate": 74.25,
+            "word_estimate": 64.0
+          },
+          "char_reduction": 0.6884,
+          "word_reduction": 0.6923,
+          "token_reduction": 0.6902,
+          "mean_reduction": 0.6903,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        },
+        "dense": {
+          "compressed": {
+            "chars": 274,
+            "words": 41,
+            "token_estimate": 61.58,
+            "char_estimate": 68.5,
+            "word_estimate": 54.67
+          },
+          "char_reduction": 0.7125,
+          "word_reduction": 0.7372,
+          "token_reduction": 0.724,
+          "mean_reduction": 0.7246,
+          "preservation": {
+            "inline_code": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": true
+          }
+        }
+      }
+    },
+    {
+      "id": "ln-04",
+      "category": "learning",
+      "baseline": {
+        "chars": 987,
+        "words": 161,
+        "token_estimate": 230.71,
+        "char_estimate": 246.75,
+        "word_estimate": 214.67
+      },
+      "modes": {
+        "spartan": {
+          "compressed": {
+            "chars": 436,
+            "words": 69,
+            "token_estimate": 100.5,
+            "char_estimate": 109.0,
+            "word_estimate": 92.0
+          },
+          "char_reduction": 0.5583,
+          "word_reduction": 0.5714,
+          "token_reduction": 0.5644,
+          "mean_reduction": 0.5647,
+          "preservation": {
+            "inline_code": {
+              "expected": 8,
+              "preserved": 5,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "caveman": {
+          "compressed": {
+            "chars": 281,
+            "words": 43,
+            "token_estimate": 63.79,
+            "char_estimate": 70.25,
+            "word_estimate": 57.33
+          },
+          "char_reduction": 0.7153,
+          "word_reduction": 0.7329,
+          "token_reduction": 0.7235,
+          "mean_reduction": 0.7239,
+          "preservation": {
+            "inline_code": {
+              "expected": 8,
+              "preserved": 6,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "telegraph": {
+          "compressed": {
+            "chars": 300,
+            "words": 46,
+            "token_estimate": 68.17,
+            "char_estimate": 75.0,
+            "word_estimate": 61.33
+          },
+          "char_reduction": 0.696,
+          "word_reduction": 0.7143,
+          "token_reduction": 0.7045,
+          "mean_reduction": 0.705,
+          "preservation": {
+            "inline_code": {
+              "expected": 8,
+              "preserved": 5,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "tweet": {
+          "compressed": {
+            "chars": 220,
+            "words": 32,
+            "token_estimate": 48.83,
+            "char_estimate": 55.0,
+            "word_estimate": 42.67
+          },
+          "char_reduction": 0.7771,
+          "word_reduction": 0.8012,
+          "token_reduction": 0.7883,
+          "mean_reduction": 0.7889,
+          "preservation": {
+            "inline_code": {
+              "expected": 8,
+              "preserved": 5,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "headline": {
+          "compressed": {
+            "chars": 251,
+            "words": 38,
+            "token_estimate": 56.71,
+            "char_estimate": 62.75,
+            "word_estimate": 50.67
+          },
+          "char_reduction": 0.7457,
+          "word_reduction": 0.764,
+          "token_reduction": 0.7542,
+          "mean_reduction": 0.7546,
+          "preservation": {
+            "inline_code": {
+              "expected": 8,
+              "preserved": 4,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "bullet": {
+          "compressed": {
+            "chars": 400,
+            "words": 64,
+            "token_estimate": 92.67,
+            "char_estimate": 100.0,
+            "word_estimate": 85.33
+          },
+          "char_reduction": 0.5947,
+          "word_reduction": 0.6025,
+          "token_reduction": 0.5983,
+          "mean_reduction": 0.5985,
+          "preservation": {
+            "inline_code": {
+              "expected": 8,
+              "preserved": 5,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "schema": {
+          "compressed": {
+            "chars": 276,
+            "words": 38,
+            "token_estimate": 59.83,
+            "char_estimate": 69.0,
+            "word_estimate": 50.67
+          },
+          "char_reduction": 0.7204,
+          "word_reduction": 0.764,
+          "token_reduction": 0.7407,
+          "mean_reduction": 0.7417,
+          "preservation": {
+            "inline_code": {
+              "expected": 8,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "zen": {
+          "compressed": {
+            "chars": 211,
+            "words": 37,
+            "token_estimate": 51.04,
+            "char_estimate": 52.75,
+            "word_estimate": 49.33
+          },
+          "char_reduction": 0.7862,
+          "word_reduction": 0.7702,
+          "token_reduction": 0.7788,
+          "mean_reduction": 0.7784,
+          "preservation": {
+            "inline_code": {
+              "expected": 8,
+              "preserved": 4,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "engineer": {
+          "compressed": {
+            "chars": 288,
+            "words": 47,
+            "token_estimate": 67.33,
+            "char_estimate": 72.0,
+            "word_estimate": 62.67
+          },
+          "char_reduction": 0.7082,
+          "word_reduction": 0.7081,
+          "token_reduction": 0.7082,
+          "mean_reduction": 0.7081,
+          "preservation": {
+            "inline_code": {
+              "expected": 8,
+              "preserved": 5,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "dense": {
+          "compressed": {
+            "chars": 260,
+            "words": 36,
+            "token_estimate": 56.5,
+            "char_estimate": 65.0,
+            "word_estimate": 48.0
+          },
+          "char_reduction": 0.7366,
+          "word_reduction": 0.7764,
+          "token_reduction": 0.7551,
+          "mean_reduction": 0.756,
+          "preservation": {
+            "inline_code": {
+              "expected": 8,
+              "preserved": 5,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        }
+      }
+    },
+    {
+      "id": "qa-01",
+      "category": "quick-qa",
+      "baseline": {
+        "chars": 410,
+        "words": 78,
+        "token_estimate": 103.25,
+        "char_estimate": 102.5,
+        "word_estimate": 104.0
+      },
+      "modes": {
+        "spartan": {
+          "compressed": {
+            "chars": 167,
+            "words": 32,
+            "token_estimate": 42.21,
+            "char_estimate": 41.75,
+            "word_estimate": 42.67
+          },
+          "char_reduction": 0.5927,
+          "word_reduction": 0.5897,
+          "token_reduction": 0.5912,
+          "mean_reduction": 0.5912,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 5,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "caveman": {
+          "compressed": {
+            "chars": 104,
+            "words": 20,
+            "token_estimate": 26.33,
+            "char_estimate": 26.0,
+            "word_estimate": 26.67
+          },
+          "char_reduction": 0.7463,
+          "word_reduction": 0.7436,
+          "token_reduction": 0.745,
+          "mean_reduction": 0.745,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 5,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "telegraph": {
+          "compressed": {
+            "chars": 140,
+            "words": 24,
+            "token_estimate": 33.5,
+            "char_estimate": 35.0,
+            "word_estimate": 32.0
+          },
+          "char_reduction": 0.6585,
+          "word_reduction": 0.6923,
+          "token_reduction": 0.6755,
+          "mean_reduction": 0.6755,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 5,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "tweet": {
+          "compressed": {
+            "chars": 165,
+            "words": 28,
+            "token_estimate": 39.29,
+            "char_estimate": 41.25,
+            "word_estimate": 37.33
+          },
+          "char_reduction": 0.5976,
+          "word_reduction": 0.641,
+          "token_reduction": 0.6195,
+          "mean_reduction": 0.6194,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 5,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "headline": {
+          "compressed": {
+            "chars": 110,
+            "words": 19,
+            "token_estimate": 26.42,
+            "char_estimate": 27.5,
+            "word_estimate": 25.33
+          },
+          "char_reduction": 0.7317,
+          "word_reduction": 0.7564,
+          "token_reduction": 0.7441,
+          "mean_reduction": 0.7441,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 3,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "bullet": {
+          "compressed": {
+            "chars": 156,
+            "words": 32,
+            "token_estimate": 40.83,
+            "char_estimate": 39.0,
+            "word_estimate": 42.67
+          },
+          "char_reduction": 0.6195,
+          "word_reduction": 0.5897,
+          "token_reduction": 0.6046,
+          "mean_reduction": 0.6046,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 5,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "schema": {
+          "compressed": {
+            "chars": 107,
+            "words": 17,
+            "token_estimate": 24.71,
+            "char_estimate": 26.75,
+            "word_estimate": 22.67
+          },
+          "char_reduction": 0.739,
+          "word_reduction": 0.7821,
+          "token_reduction": 0.7607,
+          "mean_reduction": 0.7606,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "zen": {
+          "compressed": {
+            "chars": 82,
+            "words": 15,
+            "token_estimate": 20.25,
+            "char_estimate": 20.5,
+            "word_estimate": 20.0
+          },
+          "char_reduction": 0.8,
+          "word_reduction": 0.8077,
+          "token_reduction": 0.8039,
+          "mean_reduction": 0.8039,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 3,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "engineer": {
+          "compressed": {
+            "chars": 49,
+            "words": 8,
+            "token_estimate": 11.46,
+            "char_estimate": 12.25,
+            "word_estimate": 10.67
+          },
+          "char_reduction": 0.8805,
+          "word_reduction": 0.8974,
+          "token_reduction": 0.889,
+          "mean_reduction": 0.889,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 3,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "dense": {
+          "compressed": {
+            "chars": 103,
+            "words": 15,
+            "token_estimate": 22.88,
+            "char_estimate": 25.75,
+            "word_estimate": 20.0
+          },
+          "char_reduction": 0.7488,
+          "word_reduction": 0.8077,
+          "token_reduction": 0.7784,
+          "mean_reduction": 0.7783,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 4,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        }
+      }
+    },
+    {
+      "id": "qa-02",
+      "category": "quick-qa",
+      "baseline": {
+        "chars": 615,
+        "words": 107,
+        "token_estimate": 148.21,
+        "char_estimate": 153.75,
+        "word_estimate": 142.67
+      },
+      "modes": {
+        "spartan": {
+          "compressed": {
+            "chars": 199,
+            "words": 32,
+            "token_estimate": 46.21,
+            "char_estimate": 49.75,
+            "word_estimate": 42.67
+          },
+          "char_reduction": 0.6764,
+          "word_reduction": 0.7009,
+          "token_reduction": 0.6882,
+          "mean_reduction": 0.6885,
+          "preservation": {
+            "inline_code": {
+              "expected": 11,
+              "preserved": 7,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "caveman": {
+          "compressed": {
+            "chars": 176,
+            "words": 24,
+            "token_estimate": 38.0,
+            "char_estimate": 44.0,
+            "word_estimate": 32.0
+          },
+          "char_reduction": 0.7138,
+          "word_reduction": 0.7757,
+          "token_reduction": 0.7436,
+          "mean_reduction": 0.7444,
+          "preservation": {
+            "inline_code": {
+              "expected": 11,
+              "preserved": 7,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "telegraph": {
+          "compressed": {
+            "chars": 180,
+            "words": 23,
+            "token_estimate": 37.83,
+            "char_estimate": 45.0,
+            "word_estimate": 30.67
+          },
+          "char_reduction": 0.7073,
+          "word_reduction": 0.785,
+          "token_reduction": 0.7448,
+          "mean_reduction": 0.7457,
+          "preservation": {
+            "inline_code": {
+              "expected": 11,
+              "preserved": 7,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "tweet": {
+          "compressed": {
+            "chars": 207,
+            "words": 31,
+            "token_estimate": 46.54,
+            "char_estimate": 51.75,
+            "word_estimate": 41.33
+          },
+          "char_reduction": 0.6634,
+          "word_reduction": 0.7103,
+          "token_reduction": 0.686,
+          "mean_reduction": 0.6866,
+          "preservation": {
+            "inline_code": {
+              "expected": 11,
+              "preserved": 7,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "headline": {
+          "compressed": {
+            "chars": 142,
+            "words": 18,
+            "token_estimate": 29.75,
+            "char_estimate": 35.5,
+            "word_estimate": 24.0
+          },
+          "char_reduction": 0.7691,
+          "word_reduction": 0.8318,
+          "token_reduction": 0.7993,
+          "mean_reduction": 0.8001,
+          "preservation": {
+            "inline_code": {
+              "expected": 11,
+              "preserved": 8,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "bullet": {
+          "compressed": {
+            "chars": 236,
+            "words": 35,
+            "token_estimate": 52.83,
+            "char_estimate": 59.0,
+            "word_estimate": 46.67
+          },
+          "char_reduction": 0.6163,
+          "word_reduction": 0.6729,
+          "token_reduction": 0.6435,
+          "mean_reduction": 0.6442,
+          "preservation": {
+            "inline_code": {
+              "expected": 11,
+              "preserved": 7,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "schema": {
+          "compressed": {
+            "chars": 161,
+            "words": 18,
+            "token_estimate": 32.12,
+            "char_estimate": 40.25,
+            "word_estimate": 24.0
+          },
+          "char_reduction": 0.7382,
+          "word_reduction": 0.8318,
+          "token_reduction": 0.7833,
+          "mean_reduction": 0.7844,
+          "preservation": {
+            "inline_code": {
+              "expected": 11,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "zen": {
+          "compressed": {
+            "chars": 140,
+            "words": 21,
+            "token_estimate": 31.5,
+            "char_estimate": 35.0,
+            "word_estimate": 28.0
+          },
+          "char_reduction": 0.7724,
+          "word_reduction": 0.8037,
+          "token_reduction": 0.7875,
+          "mean_reduction": 0.7879,
+          "preservation": {
+            "inline_code": {
+              "expected": 11,
+              "preserved": 7,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "engineer": {
+          "compressed": {
+            "chars": 129,
+            "words": 18,
+            "token_estimate": 28.12,
+            "char_estimate": 32.25,
+            "word_estimate": 24.0
+          },
+          "char_reduction": 0.7902,
+          "word_reduction": 0.8318,
+          "token_reduction": 0.8103,
+          "mean_reduction": 0.8108,
+          "preservation": {
+            "inline_code": {
+              "expected": 11,
+              "preserved": 7,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "dense": {
+          "compressed": {
+            "chars": 148,
+            "words": 19,
+            "token_estimate": 31.17,
+            "char_estimate": 37.0,
+            "word_estimate": 25.33
+          },
+          "char_reduction": 0.7593,
+          "word_reduction": 0.8224,
+          "token_reduction": 0.7897,
+          "mean_reduction": 0.7905,
+          "preservation": {
+            "inline_code": {
+              "expected": 11,
+              "preserved": 7,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        }
+      }
+    },
+    {
+      "id": "qa-03",
+      "category": "quick-qa",
+      "baseline": {
+        "chars": 435,
+        "words": 79,
+        "token_estimate": 107.04,
+        "char_estimate": 108.75,
+        "word_estimate": 105.33
+      },
+      "modes": {
+        "spartan": {
+          "compressed": {
+            "chars": 164,
+            "words": 26,
+            "token_estimate": 37.83,
+            "char_estimate": 41.0,
+            "word_estimate": 34.67
+          },
+          "char_reduction": 0.623,
+          "word_reduction": 0.6709,
+          "token_reduction": 0.6466,
+          "mean_reduction": 0.6468,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 4,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 3,
+              "preserved": 3,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "caveman": {
+          "compressed": {
+            "chars": 148,
+            "words": 22,
+            "token_estimate": 33.17,
+            "char_estimate": 37.0,
+            "word_estimate": 29.33
+          },
+          "char_reduction": 0.6598,
+          "word_reduction": 0.7215,
+          "token_reduction": 0.6901,
+          "mean_reduction": 0.6905,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 4,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 3,
+              "preserved": 3,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "telegraph": {
+          "compressed": {
+            "chars": 154,
+            "words": 26,
+            "token_estimate": 36.58,
+            "char_estimate": 38.5,
+            "word_estimate": 34.67
+          },
+          "char_reduction": 0.646,
+          "word_reduction": 0.6709,
+          "token_reduction": 0.6583,
+          "mean_reduction": 0.6584,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 4,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 3,
+              "preserved": 3,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "tweet": {
+          "compressed": {
+            "chars": 158,
+            "words": 25,
+            "token_estimate": 36.42,
+            "char_estimate": 39.5,
+            "word_estimate": 33.33
+          },
+          "char_reduction": 0.6368,
+          "word_reduction": 0.6835,
+          "token_reduction": 0.6598,
+          "mean_reduction": 0.66,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 4,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 3,
+              "preserved": 3,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "headline": {
+          "compressed": {
+            "chars": 158,
+            "words": 26,
+            "token_estimate": 37.08,
+            "char_estimate": 39.5,
+            "word_estimate": 34.67
+          },
+          "char_reduction": 0.6368,
+          "word_reduction": 0.6709,
+          "token_reduction": 0.6536,
+          "mean_reduction": 0.6538,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 4,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 3,
+              "preserved": 3,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "bullet": {
+          "compressed": {
+            "chars": 190,
+            "words": 32,
+            "token_estimate": 45.08,
+            "char_estimate": 47.5,
+            "word_estimate": 42.67
+          },
+          "char_reduction": 0.5632,
+          "word_reduction": 0.5949,
+          "token_reduction": 0.5788,
+          "mean_reduction": 0.579,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 4,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 3,
+              "preserved": 3,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "schema": {
+          "compressed": {
+            "chars": 158,
+            "words": 25,
+            "token_estimate": 36.42,
+            "char_estimate": 39.5,
+            "word_estimate": 33.33
+          },
+          "char_reduction": 0.6368,
+          "word_reduction": 0.6835,
+          "token_reduction": 0.6598,
+          "mean_reduction": 0.66,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 3,
+              "preserved": 3,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "zen": {
+          "compressed": {
+            "chars": 140,
+            "words": 23,
+            "token_estimate": 32.83,
+            "char_estimate": 35.0,
+            "word_estimate": 30.67
+          },
+          "char_reduction": 0.6782,
+          "word_reduction": 0.7089,
+          "token_reduction": 0.6933,
+          "mean_reduction": 0.6934,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 4,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 3,
+              "preserved": 3,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "engineer": {
+          "compressed": {
+            "chars": 69,
+            "words": 12,
+            "token_estimate": 16.62,
+            "char_estimate": 17.25,
+            "word_estimate": 16.0
+          },
+          "char_reduction": 0.8414,
+          "word_reduction": 0.8481,
+          "token_reduction": 0.8447,
+          "mean_reduction": 0.8447,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 2,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 3,
+              "preserved": 1,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "dense": {
+          "compressed": {
+            "chars": 144,
+            "words": 22,
+            "token_estimate": 32.67,
+            "char_estimate": 36.0,
+            "word_estimate": 29.33
+          },
+          "char_reduction": 0.669,
+          "word_reduction": 0.7215,
+          "token_reduction": 0.6948,
+          "mean_reduction": 0.6951,
+          "preservation": {
+            "inline_code": {
+              "expected": 6,
+              "preserved": 4,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 3,
+              "preserved": 3,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        }
+      }
+    },
+    {
+      "id": "qa-04",
+      "category": "quick-qa",
+      "baseline": {
+        "chars": 898,
+        "words": 145,
+        "token_estimate": 208.92,
+        "char_estimate": 224.5,
+        "word_estimate": 193.33
+      },
+      "modes": {
+        "spartan": {
+          "compressed": {
+            "chars": 305,
+            "words": 51,
+            "token_estimate": 72.12,
+            "char_estimate": 76.25,
+            "word_estimate": 68.0
+          },
+          "char_reduction": 0.6604,
+          "word_reduction": 0.6483,
+          "token_reduction": 0.6548,
+          "mean_reduction": 0.6545,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "caveman": {
+          "compressed": {
+            "chars": 194,
+            "words": 33,
+            "token_estimate": 46.25,
+            "char_estimate": 48.5,
+            "word_estimate": 44.0
+          },
+          "char_reduction": 0.784,
+          "word_reduction": 0.7724,
+          "token_reduction": 0.7786,
+          "mean_reduction": 0.7783,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "telegraph": {
+          "compressed": {
+            "chars": 230,
+            "words": 40,
+            "token_estimate": 55.42,
+            "char_estimate": 57.5,
+            "word_estimate": 53.33
+          },
+          "char_reduction": 0.7439,
+          "word_reduction": 0.7241,
+          "token_reduction": 0.7347,
+          "mean_reduction": 0.7342,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 0,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "tweet": {
+          "compressed": {
+            "chars": 218,
+            "words": 37,
+            "token_estimate": 51.92,
+            "char_estimate": 54.5,
+            "word_estimate": 49.33
+          },
+          "char_reduction": 0.7572,
+          "word_reduction": 0.7448,
+          "token_reduction": 0.7515,
+          "mean_reduction": 0.7512,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "headline": {
+          "compressed": {
+            "chars": 218,
+            "words": 36,
+            "token_estimate": 51.25,
+            "char_estimate": 54.5,
+            "word_estimate": 48.0
+          },
+          "char_reduction": 0.7572,
+          "word_reduction": 0.7517,
+          "token_reduction": 0.7547,
+          "mean_reduction": 0.7546,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 1,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 1,
+              "pass": true
+            },
+            "overall_pass": false
+          }
+        },
+        "bullet": {
+          "compressed": {
+            "chars": 346,
+            "words": 60,
+            "token_estimate": 83.25,
+            "char_estimate": 86.5,
+            "word_estimate": 80.0
+          },
+          "char_reduction": 0.6147,
+          "word_reduction": 0.5862,
+          "token_reduction": 0.6015,
+          "mean_reduction": 0.6008,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 0,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "schema": {
+          "compressed": {
+            "chars": 237,
+            "words": 37,
+            "token_estimate": 54.29,
+            "char_estimate": 59.25,
+            "word_estimate": 49.33
+          },
+          "char_reduction": 0.7361,
+          "word_reduction": 0.7448,
+          "token_reduction": 0.7401,
+          "mean_reduction": 0.7403,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 0,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "zen": {
+          "compressed": {
+            "chars": 135,
+            "words": 24,
+            "token_estimate": 32.88,
+            "char_estimate": 33.75,
+            "word_estimate": 32.0
+          },
+          "char_reduction": 0.8497,
+          "word_reduction": 0.8345,
+          "token_reduction": 0.8426,
+          "mean_reduction": 0.8423,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 0,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "engineer": {
+          "compressed": {
+            "chars": 209,
+            "words": 35,
+            "token_estimate": 49.46,
+            "char_estimate": 52.25,
+            "word_estimate": 46.67
+          },
+          "char_reduction": 0.7673,
+          "word_reduction": 0.7586,
+          "token_reduction": 0.7633,
+          "mean_reduction": 0.763,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 0,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        },
+        "dense": {
+          "compressed": {
+            "chars": 187,
+            "words": 32,
+            "token_estimate": 44.71,
+            "char_estimate": 46.75,
+            "word_estimate": 42.67
+          },
+          "char_reduction": 0.7918,
+          "word_reduction": 0.7793,
+          "token_reduction": 0.786,
+          "mean_reduction": 0.7857,
+          "preservation": {
+            "inline_code": {
+              "expected": 2,
+              "preserved": 0,
+              "pass": false
+            },
+            "code_blocks": {
+              "expected": 0,
+              "preserved": 0,
+              "pass": true
+            },
+            "identifiers": {
+              "expected": 1,
+              "preserved": 0,
+              "pass": false
+            },
+            "overall_pass": false
+          }
+        }
+      }
+    }
+  ]
+}

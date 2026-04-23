@@ -1,0 +1,59 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TERSE Benchmark Corpus",
+  "description": "Schema for benchmarks/corpus.json — the prompt/response pairs used by the benchmark runner.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "category", "prompt", "baseline", "responses"],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z]{2}-[0-9]{2}$",
+        "description": "Unique id in the form 'xx-NN' (category code + number)"
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "code-review",
+          "debugging",
+          "architecture",
+          "learning",
+          "quick-qa",
+          "systems-design",
+          "api-design"
+        ]
+      },
+      "prompt": {
+        "type": "string",
+        "minLength": 5
+      },
+      "baseline": {
+        "type": "string",
+        "minLength": 50,
+        "description": "A representative 'normal Claude' response — the long form we compress from."
+      },
+      "responses": {
+        "type": "object",
+        "required": [
+          "spartan", "caveman", "telegraph", "tweet", "headline",
+          "bullet", "schema", "zen", "engineer", "dense"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "spartan": { "type": "string", "minLength": 1 },
+          "caveman": { "type": "string", "minLength": 1 },
+          "telegraph": { "type": "string", "minLength": 1 },
+          "tweet": { "type": "string", "minLength": 1 },
+          "headline": { "type": "string", "minLength": 1 },
+          "bullet": { "type": "string", "minLength": 1 },
+          "schema": { "type": "string", "minLength": 1 },
+          "zen": { "type": "string", "minLength": 1 },
+          "engineer": { "type": "string", "minLength": 1 },
+          "dense": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}
